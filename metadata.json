@@ -1,0 +1,6 @@
+{
+  "name": "CHROMA SLICE 3D",
+  "description": "A kinetic first-person 3D glass-slicing arcade game with procedural geometry, real-time plane-clipped crystal splitting, bullet time, and synthesized synthwave audio.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
